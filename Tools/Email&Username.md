@@ -49,7 +49,7 @@
 | [WhatsMyName](https://whatsmyname.app) | Username enumeration across hundreds of sites | ✅ | 🇺🇸 USA |
 | [Maigret](https://github.com/soxoj/maigret) | Advanced username OSINT — collects profile info | ✅ | 🇷🇺 Russia |
 | [Namechk](https://namechk.com) | Username availability across platforms | ✅ | 🇺🇸 USA |
-| [UserSearch.org](https://usersearch.org) | Username search across 80+ sites | ✅ | 🇺🇸 USA |
+| [UserSearch](https://usersearch.com/) | Username, email and phone OSINT with integrated premium data sources | 🔶 Some username checks need no account; full access requires an account and premium data is paid | 🇬🇧 UK |
 | [Blackbird](https://github.com/p1ngul1n0/blackbird) | Fast username search across 500+ sites | ✅ | 🇧🇷 Brazil |
 
 ---
