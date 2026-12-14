@@ -58,7 +58,7 @@
 | Tool | Description | Free | Origin |
 |------|-------------|------|--------|
 | [TweetDeck](https://tweetdeck.twitter.com) | Advanced Twitter search & monitoring | ✅ | 🇺🇸 USA |
-| [twtData Trends](https://twtdata.com/twitter-trends/) | X/Twitter trending topics by country and city, with a dated archive | ✅ | 🌐 Online |
+| [twtData Trends](https://twtdata.com/twitter-trends/) | X/Twitter trending topics by country and city, dated pages (past week free, older dates by subscription) | ✅ | 🌐 Online |
 | [Followerwonk](https://followerwonk.com) | Twitter bio search and follower analysis | 🔶 Freemium | 🇺🇸 USA |
 | [Botometer](https://botometer.osome.iu.edu) | Bot detection for Twitter accounts | ✅ | 🇺🇸 USA |
 
